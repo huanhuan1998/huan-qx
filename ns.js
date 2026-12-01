@@ -1,6 +1,3 @@
-// NS_Checkin.js for Quantumult X
-// Author: 凉心 (Modified for QX)
-// Date: 2026-03-31
 
 const NS_HEADER_KEY = "NS_Headers";
 const TITLE = "NS 签到";
